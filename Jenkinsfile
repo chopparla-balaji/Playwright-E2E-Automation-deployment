@@ -40,7 +40,7 @@ pipeline {
     }
     post {
         always {
-            archiveArtifacts artifacts: 'play/playwright-report/**', allowEmptyArchive: true
+            archiveArtifacts artifacts: 'playwright/playwright-report/**', allowEmptyArchive: true
         }
     }
 }
