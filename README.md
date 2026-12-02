@@ -17,7 +17,7 @@ It automates end-to-end test execution using Playwright and Node.js on a Windows
 
 ## Pipeline Stages
 
-1. **Connect GitHub Repo** – Clones the Playwright E2E Automation Framework from GitHub into the `playwright/` directory.
+1. **Connect GitHub Repository** – Clones the Playwright E2E Automation Framework from GitHub into the `playwright/` directory.
 2. **Install Packages** – Installs Node.js dependencies and Playwright browser binaries.
 3. **Execute Playwright Automation Test Scripts** – Runs all Playwright E2E test cases across configured browsers.
 
